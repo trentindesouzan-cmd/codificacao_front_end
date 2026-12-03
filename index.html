@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Prática CSS — Capítulo 3</title>
+  <link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+<header id="topo"><h1>Laboratório de interações</h1><nav><a href="#formulario">Formulário</a> | <a href="#cartoes">Cartões</a></nav></header>
+<main>
+  <section class="hero"><h2>Aprenda CSS na prática</h2></section>
+  <section id="cartoes"><h2>Cartões</h2><article class="card"><h3>HTML</h3><a href="#formulario">Saiba mais</a></article><article class="card"><h3>CSS</h3><a href="#formulario">Saiba mais</a></article><article class="card"><h3>JavaScript</h3><a href="#formulario">Saiba mais</a></article></section>
+  <section id="formulario"><h2>Formulário de teste</h2><form>
+    <div class="campo"><label for="email">E-mail</label><input id="email" type="email" placeholder="nome@exemplo.com" required></div>
+    <div class="campo"><label>Nome <input type="text" placeholder="Seu nome"></label></div>
+    <div><input id="aceite" type="checkbox"><label for="aceite">Aceito os termos</label></div>
+    <button class="botao" type="button">Confirmar</button><button class="botao" type="button" disabled>Indisponível</button>
+  </form></section>
+  <h2>Animação demonstrativa</h2><div class="spinner" aria-hidden="true"></div><p>Simulação visual de carregamento</p><label><input type="checkbox" class="pausa"> Pausar animação</label>
+  <p><a href="#topo">Voltar ao topo</a></p>
+</main>
+</body>
+</html>
